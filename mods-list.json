@@ -21,6 +21,11 @@
                     "game_version": 212400,
                     "weight": 79396416,
                     "url": "https://github.com/dary1337/YSM_Archives/releases/download/v212400/ysm_212400.7z"
+                },
+                {
+                    "game_version": 217301,
+                    "weight": 77166297,
+                    "url": "https://github.com/dary1337/YSM_Archives/releases/download/v217301/ysm_217301.7z"
                 }
             ]
         },
