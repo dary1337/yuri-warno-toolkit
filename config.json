@@ -42,14 +42,14 @@
                 {
                     "id": "YSM",
                     "state": "verified",
-                    "checked": "2026-11-21T11:41:30Z",
-                    "game_version": 212400
+                    "checked": "2026-12-19T19:09:40Z",
+                    "game_version": 217301
                 },
                 {
                     "id": "WTO",
                     "state": "verified",
-                    "checked": "2026-11-21T11:41:30Z",
-                    "game_version": 212400
+                    "checked": "2026-12-19T19:09:40Z",
+                    "game_version": 217301
                 }
             ]
         },
@@ -186,6 +186,23 @@
                     "state": "verified",
                     "checked": "2026-11-04T12:23:10Z",
                     "game_version": 201602
+                }
+            ]
+        },
+        {
+            "workshop_id": 3850635685,
+            "overlays": [
+                {
+                    "id": "YSM",
+                    "state": "verified",
+                    "checked": "2026-12-19T19:09:40Z",
+                    "game_version": 217301
+                },
+                {
+                    "id": "WTO",
+                    "state": "verified",
+                    "checked": "2026-12-19T19:09:40Z",
+                    "game_version": 217301
                 }
             ]
         }
